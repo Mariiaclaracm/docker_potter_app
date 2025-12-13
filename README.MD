@@ -1,7 +1,3 @@
----
-
-## 📄 **README.md pronto (cole isso no GitHub)**
-
 ```markdown
 # 🚀 docker_potter_app
 
@@ -157,9 +153,3 @@ Crie uma pasta chamada `prints/` e adicione 3 imagens:
 
 Este projeto está sob a licença **Creative Commons Attribution 4.0 International (CC-BY 4.0)**.
 Veja o arquivo `LICENSE` para mais detalhes.
-
----
-
-```
-
----
