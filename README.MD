@@ -1,16 +1,3 @@
-Perfeito! 🎉 Agora que o **repositório está criado** em:
-
-👉 **[https://github.com/Mariiaclaracm/docker_potter_app](https://github.com/Mariiaclaracm/docker_potter_app)**
-
-Eu preparei um **README.md completo e pronto para colar** no seu repositório.
-Ele segue **100% o que o PDF do professor pede**, com instruções, estrutura, prints e modelo de dados.
-
-Você só precisa:
-
-✔ copiar o conteúdo abaixo
-✔ colar dentro do arquivo **README.md** no seu GitHub
-✔ adicionar suas imagens na pasta `prints/`
-
 ---
 
 ## 📄 **README.md pronto (cole isso no GitHub)**
